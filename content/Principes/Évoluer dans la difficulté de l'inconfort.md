@@ -17,11 +17,11 @@ Note : "Accepter" ne signifie pas "se résigner", mais vivre une situation dans 
 - **Détester le confort** & **les petits plaisirs immédiats**
 - [[Sortir de notre zone de confort]]
 #### Prérequis
-- Évoluer dans un inconfort **aligné au sens donné à sa vie**. Pour devenir qui on a envie d'être ([[Suivre le sens donné à sa vie]] & [[Se battre pour devenir qui on a envie d'être]]).
+- Évoluer dans un inconfort **aligné au sens donné à sa vie**. Pour devenir qui on a envie d'être ([[Suivre le sens donné à sa vie]] & [[Se battre pour devenir qui on a envie d'être]]).  
 	/!\ Et non pour devenir qui les autres ont envies qu'on deviennent.
 
 Autrement dit
-- Avoir une **motivation intrinsèque**. Étant une motivation venant du sens donné à notre vie.
+- Avoir une **motivation intrinsèque**. Étant une motivation venant du sens donné à notre vie.  
 	/!\ Et non une motivation **sous pression de l'autre**. C'est à dire avec une motivation **extrinsèque**. Personne ne devrait avoir la légitimité de nous obliger à faire quelques choses si cette chose est désaligné avec le sens de notre vie.  
 	Car ça les amis cela s'appelle de l'esclavage. Et pourtant beaucoup sont ceux, à l'école ou dans la vie pro, travaillant avec une motivation extrinsèque. Pour avoir de bonne note ou un salaire. C'est ce qu'on pourrait appeler : [[L'esclavage moderne]].
 #### \</>

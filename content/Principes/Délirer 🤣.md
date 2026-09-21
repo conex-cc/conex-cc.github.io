@@ -16,13 +16,13 @@ Autrement dit, pour éviter d'avoir une vie chiante. C'est logique, si on a une 
 ## Pour créer de la complicité (#'private_joke)
  Avec soi-même ou les autres. Développant l'amour propre ou l'amour pour les autres ([[Nouer des relations]])
 ## Faire des choses improbables (dans des lieux improbables)
-## [[Transgresser les règles]]
+
 ## Avoir de l'autodérision
 ## Réaliser ces passions
 
 # Réflexions
 \> [27/12/2025] **Faire juste pour le fun**, pour délirer. Mais toujours dans le respect de soi, des autres et de la nature  
-Le fun se trouve dans des actions simples : courir, sauter, grimper, lancer, attraper, se déplacer de façon atypique (ex: accroupi), chanter, etc.  
+Le fun se trouve dans des actions simples : courir, sauter, grimper, lancer, attraper, s'accroupir, chanter, etc.  
 => Tu rigoles, tu prend la vie dans sa forme la plus simple, tu combles tes besoins et tu te sentiras heureux. ([[Combler nos besoins]] - [[S'épanouir]])
 
 \> [29/12/2025] **J'ai la flemme de perdre la joie de vivre**  
