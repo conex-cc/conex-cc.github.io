@@ -1,6 +1,4 @@
 ---
-Sous-type:
-  - principe
 date: 2026-01-15
 ---
 Dans notre société, on nous éduque à **faire** et à **être gentil**, dans le sens dire "oui" quand nous pensons "non". Finalement, on nous éduque à être des robots dociles. Mais on nous apprend pas à **être soi-même**, dans le sens oser être qui nous voulons être sans manquer de respect (à soi, aux autres, à la Vie (la Nature, l'Univers, l'Esprit, Dieu, etc - Nommez cette troisième dimension comme vous voulez).

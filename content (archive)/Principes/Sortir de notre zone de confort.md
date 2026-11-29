@@ -1,6 +1,4 @@
 ---
-Sous-type:
-  - principe
 date: 2024-08-02
 ---
 [[Le confort]]

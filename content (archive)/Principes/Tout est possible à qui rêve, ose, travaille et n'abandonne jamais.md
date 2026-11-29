@@ -1,6 +1,4 @@
 ---
-Sous-type:
-  - principe
 date: 2025-06-24
 ---
 [[S'épanouir]]

@@ -1,6 +1,4 @@
 ---
-Sous-type:
-  - réflexion
 date: 2026-01-13
 date création: 2026-01-08
 ---

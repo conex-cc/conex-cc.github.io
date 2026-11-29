@@ -1,6 +1,4 @@
 ---
-Sous-type:
-  - principe
 date: 2026-01-17
 ---
 # Principes

@@ -1,6 +1,4 @@
 ---
-Sous-type:
-  - concept
 date: 2025-12-23
 ---
 # Principes

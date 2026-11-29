@@ -43,7 +43,7 @@ Donc, pourquoi vivre ? Pour **combler mes besoin** afin de vivre. En d'autre ter
 Je vous propose ici une ébauche d'une réponse introspective, tentant de répondre à cette question.  
 
 Qui suis-je, à l'échelle de mon individualité ?  
-Pour commencer je peux dire que je suis de nature calme et introverti, surprenant et comique parfois. J'ai le rire facile tout en prenant la vie et la quête de l'épanouissement très au sérieux. M'amenant à remettre souvent en question la vie. Puis à expérimenter à partir de ces remises en question m'amenant parfois à faire des choses surprenante et inconventionnelles (ex : [[2026-01-08 - Course pied nu dans la neige]]).  
+Pour commencer je peux dire que je suis de nature calme et introverti, surprenant et comique parfois. J'ai le rire facile tout en prenant la vie et la quête de l'épanouissement très au sérieux. M'amenant à remettre souvent en question la vie. Puis à expérimenter à partir de ces remises en question m'amenant parfois à faire des choses surprenante et inconventionnelles (ex : [[2026-01-08 Course pied nu dans la neige]]).  
 Je suis sensible aux valeurs de solidarité, d'entraide, de générosité, de sobriété ou de l'effort. Je me définit également comme chanteur, danseur, acrobate, grimpeur ou comédien. Mais aussi comme un explorateur cherchant à renouer contact avec l'inconfort de la nature afin de développer résilience, résistance, force et humilité. Et ainsi développer une paix intérieur pour aborder la vie simplement et sans prise de tête.  
 Cela me semble à l'heure d'aujourd'hui la meilleur démarche pour kiffer ma vie.  
 

@@ -1,0 +1,3 @@
+# Réflexions
+## 14-01-2025 Oh je crois que j'ai trouvé (Max Bird)
+https://www.youtube.com/watch?v=Z5YmNDvcKmQ&list=PLtMgcPEJzgIL9gtjRFOrpCwtbPs1X1i3o

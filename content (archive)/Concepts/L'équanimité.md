@@ -1,6 +1,4 @@
 ---
-Sous-type:
-  - concept
 date: 2025-12-08
 ---
 Accepter de façon égale nos sensations agréables comme désagréables. Accepter que leurs présences ne soit que de passage. Mais ne signifie pas être indifférent.

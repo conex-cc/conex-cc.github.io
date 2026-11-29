@@ -1,6 +1,4 @@
 ---
-Sous-type:
-  - principe
 date: 2026-01-06
 date création: 2025-12-29
 ---

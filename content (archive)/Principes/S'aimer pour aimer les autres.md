@@ -1,6 +1,4 @@
 ---
-Sous-type:
-  - principe
 date: 2026-01-17
 ---
 Développer de **l'amour propre** puis de **l'amour pour les autres** et **pour la Vie**\*  

@@ -80,7 +80,7 @@ Fig. - Processus pour s'épanouir
 ![[Processus pour s'épanouir, version gamifiée.jpg|350]]  
 Fig. - Processus pour s'épanouir, version gamifiée
 
-![[Épanouissomètre.jpg|150]]  
+![[public/_Médias_/Illustrations/Épanouissomètre.jpg|150]]  
 Fig. - Épanouissomètre
 
 ![[Nos besoins gravitent autour de notre vie.jpg|350]]  

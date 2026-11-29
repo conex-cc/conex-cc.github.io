@@ -1,6 +1,4 @@
 ---
-Sous-type:
-  - principe
 date: 2026-01-11
 date création: 2026-01-07
 ---
@@ -33,6 +31,6 @@ J'ai un peu la flemme de devenir quelqu'un enfermé dans sa routine dévoué pou
 	Puis une création personnelle ![[2025-10-30 - Délire truite sardine.m4a]] Puis la création des copains 😂
 	![[2025-10-30 - Délire truite sardine (polyphonie).m4a]]
 - **Courir pied nu** (et torse nu) **dans la forêt** (en hiver (dans la neige))
-	- [[2026-01-08 - Course pied nu dans la neige]] ou [[2025-12-19 - Course pied nu hors des sentiers]]
+	- [[2026-01-08 Course pied nu dans la neige]] ou [[2025-12-19 Course pied nu hors des sentiers]]
 - **Grimper aux arbres**
 - Etc.
