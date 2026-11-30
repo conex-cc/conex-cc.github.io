@@ -10,4 +10,5 @@ C'est bien d'être vivant, c'est encore mieux d'être épanoui.
 
 ## Comment
 - Prendre plaisir à vivre - S'amuser - Délirer
+- Bouger (faire du sport) - Penser (réfléchir, concevoir, imaginer, rêver)
 - Flirter avec l'inconfort. Puis retrouver un état d'équilibre dans le confort
