@@ -4,7 +4,7 @@ date création: 2026-01-07
 ---
 **La quintessence de l'intelligence**. Afin d'éviter d'être con, en restant enfermé dans nos idées reçus, périmées, ou nos [[Croyances limitantes|croyances limitantes]].
 
-# Principes
+# Comment
 - [[Se remettre en question]]
 
 # Réflexions
