@@ -15,6 +15,8 @@ Autrement dit, pour éviter d'avoir une vie chiante. C'est logique, si on a une 
  Avec soi-même ou les autres. Développant l'amour propre ou l'amour pour les autres - [[Nouer des relations sociales]]
 
 # Comment
+## Faire juste pour le fun
+Mais toujours dans le respect de soi, des autres et de la nature.  
 ## Faire des choses improbables (dans des lieux improbables)
 ## Transgresser les règles
 Avec modération et toujours être respectueux
@@ -22,17 +24,11 @@ Avec modération et toujours être respectueux
 ## Réaliser ces passions
 
 # Réflexions
-## 2025-12-27 Faire juste pour le fun, pour délirer
-Mais toujours dans le respect de soi, des autres (ex: non au harcèlement) et de la nature.  
-Ex : Élise Brillac qui est parti en Mongolie, quand je lui ai demandé pourquoi, elle m'a répondu "Pour le fun"
-
-Le fun se trouve dans des actions simples : courir, sauter, grimper, lancer, attraper, se déplacer de façon atypique (ex: accroupi, en araignée, scorpion , lézare, main2 pied2 crabe (ex: forma live, on a bcp ris), etc.), chanter, etc.  
-=> Tu rigoles, tu prend la vie dans sa forme la plus simple, tu combles tes besoins et tu te sentiras heureux. ([[Combler ses besoins]] - [[S'épanouir]])
 
 ## 2025-12-19 J'ai la flemme de perdre la joie de vivre
 J'ai un peu la flemme de devenir quelqu'un enfermé dans sa routine dévoué pour son travail, ayant perdu toute sa joie de vivre. Se préoccupant uniquement de choses extérieurs à soi-même, oubliant de prendre du temps pour soi. En regardant autour de moi, cela semble être la réalité de beaucoup, mais leur vie ne vend pas du rêve.
 
-# Inspirations
+# Exemples personnels
 - **S'enjailler sur une chanson aux paroles absurdes**  
   #'truite_sardine, dédicace aux copains de ce délire initié par l'ami Élie (cf <a href="https://www.instagram.com/reel/DPWi8IJiP2x/?utm_source=ig_web_button_share_sheet&igsh=MzRlODBiNWFlZA==" target="_blank">post insta</a> - <a href="https://on.soundcloud.com/VPHzM8wTyFfHrN0QYQ" target="_blank">soundclound</a>)   
 	Puis une création personnelle
