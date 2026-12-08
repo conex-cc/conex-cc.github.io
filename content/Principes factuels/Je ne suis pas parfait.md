@@ -7,7 +7,7 @@ Parfois je blesse par mes mots ou par ma façon d'être.
 Parfois je juge et j'ai du mépris.  
 Autrement dit, **je suis un connard**.
 
-Ceux qui croient en Dieu appellerais ça pécher. Moi j'appelle être un connard.  
+Ceux qui croient en Dieu appellerais ça pécher. Moi j'appelle cela être un connard.  
 J'en entends déjà certains dire : "Mais non il ne faut pas dire ça". Disons ce qu'on pense, au lieu de dire ce qui est accepté socialement de dire. Ça éviterai bon nombre de mal exprimés et de mal entendu.
 
 Parfois, j'ai besoin d'être égoïste. J'ai besoin de penser à moi avant les autres, car si tout le monde pense aux autres sans jamais penser à soi, tout le monde ira mal. Après c'est comme tout, il y a un équilibre à trouver.  
