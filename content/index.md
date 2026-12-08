@@ -1,7 +1,7 @@
 ---
 title: Mon jardin numérique
 ---
-« [[J'essaye de comprendre]] » la Vie. C'est ambitieux.
+« [[J'essaye de comprendre]] » la Vie. C'est ambitieux.  
 Garder votre esprit critique pour remettre en question les dingueries que je peux écrire.
 # Par où commencer ?
 - [[S'épanouir]] - [[Nouer des relations]]
