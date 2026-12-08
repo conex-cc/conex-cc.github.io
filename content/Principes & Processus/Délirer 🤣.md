@@ -12,7 +12,7 @@ Autrement dit, pour éviter d'avoir une vie chiante. C'est logique, si on a une 
 ## [[Évoluer dans l'inconfort]] avec plus de facilité
 - Utiliser l'énergie du délire pour se motiver/oser. Puis ajuster le tir. C'est tjs plus intéressant que d'hésiter puis de renoncer. Aide à s'engager à fond
 ## Créer de la complicité (#'private_joke)
- Avec soi-même ou les autres. Développant l'amour propre ou l'amour pour les autres - [[Nouer des relations sociales]]
+ Avec soi-même ou les autres. Développant l'amour propre ou l'amour pour les autres - [[Nouer des relations]]
 
 # Comment
 ## Faire juste pour le fun
