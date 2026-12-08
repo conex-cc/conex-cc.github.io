@@ -2,8 +2,11 @@
 title: Mon jardin numérique
 ---
 « [[J'essaye de comprendre]] » la Vie. C'est ambitieux.
+Garder votre esprit critique pour remettre en question les dingueries que je peux écrire.
 # Par où commencer ?
-- [[Perdre ma joie de vivre est ma plus grande peur]]
+- [[S'épanouir]] - [[Nouer des relations]]
+- 2026-12-08 [[Je ne suis pas parfait]]
+- 2026-11-29 [[Perdre ma joie de vivre est ma plus grande peur]]
 
 PS : Les "principes factuels", sont plus exactement des points de vues
 
