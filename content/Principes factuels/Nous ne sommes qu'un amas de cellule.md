@@ -22,3 +22,6 @@ Nos ressentis et nos émotions semble être le langage de notre corps. Il nous e
 Ainsi, à chacun d'apprendre le langage de ses ressentis, de ses émotions, et de ses biais, pour œuvrer astucieusement à maintenir un équilibre. Tout cela, à partir de son jeu de carte de la vie. Effectivement, au jeu de la vie chacun à son propre jeu de carte. Et oui la vie est injuste. Certains évolue dans des environnements plus ou moins stressant (déséquilibre) et parmi eux certains arrive plus ou moins à se réguler pour maintenir leur équilibre.
 
 Et pourquoi s'embêter à maintenir l'équilibre ? Pour vivre. Vivre pour vivre. Cela peut donner un vertige existentiel, mais on apprend à l'appréhender.
+
+**𝄞 [[Maintenir l'équilibre]]**
+![[Maintenir l'équilibre.mp3]]
