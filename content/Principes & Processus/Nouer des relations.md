@@ -4,4 +4,4 @@ date: 2026-12-08
 
 ![[Nouer des relations.png]]
 # Principes
-- [[Délirer 🤣]]
+- [[Avoir un brin de folie]]

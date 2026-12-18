@@ -1,7 +1,6 @@
 ---
 date: 2026-12-04
 ---
-
 Insatisfait de ma manière d'être, de faire, de penser, conscient que j'ai des biais cognitifs.
 Insatisfait de mes idées sur la vie, de mes connaissances et de mes compétences physiques et intellectuelles
 Insatisfait de mes relations sociales.

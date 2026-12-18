@@ -5,5 +5,5 @@ date: 2026-01-08
 >Vidéo tournée le 08/01/2026 lors d'un l'épisode neigeux en région parisienne
 
 # Pourquoi
-- [[Délirer 🤣]]
+- [[Avoir un brin de folie]]
 - Flirter avec l'inconfort
