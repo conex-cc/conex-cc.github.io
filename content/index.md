@@ -6,6 +6,7 @@ Garder votre esprit critique pour remettre en question les dingueries que je peu
 # Par où commencer ?
 - [[S'épanouir]] - [[Maintenir l'équilibre]] (**𝄞**)
 - [[Avoir un brin de folie]] (**𝄞**)
+- 2026-12-17 [[Nous ne sommes qu'un amas de cellules]]
 - 2026-12-08 [[Je ne suis pas parfait]]
 - 2026-11-29 [[Perdre ma joie de vivre est ma plus grande peur]]
 
