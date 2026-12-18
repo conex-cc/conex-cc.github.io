@@ -8,7 +8,7 @@ Délirer 🤣 - **Soyons fou !** Et rions de notre folie, je vous jure ça fait 
 ![[Venez on fait des trucs inutiles.mp3]]
 
 **𝄞 Un grain de sel** (La Diffusion Catéchistique)  
-<a href="https://www.youtube.com/watch?v=RayfHpuj2fI" target="_blank">https://www.youtube.com/watch?v=RayfHpuj2fI</a> - L'interprétation manque de folie, mais ce sont les paroles qui sont intéressantes
+<a href="https://www.youtube.com/watch?v=RayfHpuj2fI" target="_blank">youtube.com/watch?v=RayfHpuj2fI</a> - L'interprétation manque de folie, mais ce sont les paroles qui sont intéressantes
 
 # Pourquoi
 
