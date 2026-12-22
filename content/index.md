@@ -2,7 +2,7 @@
 title: Mon jardin numérique
 ---
 « [[J'essaye de comprendre]] » la Vie. C'est ambitieux.  
-Garder votre esprit critique pour remettre en question les dingueries que je peux écrire.
+Garder votre esprit critique pour remettre en question les dingueries que je peux écrire. Je n'écris pas pour que l'on soit d'accord avec ce que j'écris, mais pour partager ma compréhension du monde, avec ces incohérences. La faisant évoluer et m'amenant parfois à être en désaccord avec mon moi du passé.
 # Par où commencer ?
 - [[S'épanouir]] - [[Maintenir l'équilibre]] (**𝄞**)
 - [[Avoir un brin de folie]] (**𝄞**)
